@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.venv/
+.env
+# Licensed LSEG inputs & saved R objects
+nikkei_raw.csv
+nikkei_clean.csv
+nikkei_returns.csv
+nikkei_squared_returns.csv
+df_var.csv
+forecast_plot_data.csv
+*.rds
+private_data/
